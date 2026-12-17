@@ -1,0 +1,24 @@
+{
+  "rules": {
+    "percent": 5,
+    "minMarginPct": 25,
+    "ending": 0.9
+  },
+  "items": [
+    {
+      "name": "Shampoo",
+      "cost": 9.0,
+      "price": 14.9
+    },
+    {
+      "name": "Soap bar",
+      "cost": 3.2,
+      "price": 4.5
+    },
+    {
+      "name": "Towel",
+      "cost": 18.0,
+      "price": 29.9
+    }
+  ]
+}
